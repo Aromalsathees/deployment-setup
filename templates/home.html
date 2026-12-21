@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Products</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+    <h1>Our Products</h1>
+
+    {% for product in data %}
+        <h3>{{ product.name }}</h3>
+        <p>{{ product.price }}</p>
+    {% endfor %}
+
+    <script src="{% static 'js/script.js' %}"></script>
+
+</body>
+</html>
